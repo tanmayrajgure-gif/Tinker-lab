@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Webpage</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .about-heading {
+            color: #8b4513;
+        }
+
+        .small-note {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <!-- Inline CSS -->
+        <h1 style="color: #8b4513;">
+            Tanmay Rajgure
+        </h1>
+
+        <p>Computer Science Student</p>
+
+        <p class="small-note">
+            A little about me, my studies and things I like
+        </p>
+
+        <!-- Navigation Buttons -->
+        <nav class="navbar">
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#things">Things About Me</a>
+            <a href="#goals">My Goals</a>
+        </nav>
+
+    </header>
+
+
+    <div class="container">
+
+        <!-- About Me -->
+
+        <section class="about" id="about">
+
+            <h2 class="about-heading">About Me</h2>
+
+            <p>
+                Hi, I am Tanmay. I am currently studying B.Tech Computer
+                Science at Symbiosis Institute of Technology, Nagpur.
+            </p>
+
+            <p>
+                I am still learning the basics of programming and web
+                development. I like trying new things on the computer and
+                understanding how different things work.
+            </p>
+
+        </section>
+
+
+        <!-- Education -->
+
+        <section class="card" id="education">
+
+            <h2>My Education</h2>
+
+            <table>
+
+                <tr>
+                    <th>Course</th>
+                    <th>Place</th>
+                    <th>Year</th>
+                </tr>
+
+                <tr>
+                    <td>B.Tech CSE</td>
+                    <td>SIT Nagpur</td>
+                    <td>2026 - 2030</td>
+                </tr>
+
+                <tr>
+                    <td>Class 12</td>
+                    <td>CBSE</td>
+                    <td>2026</td>
+                </tr>
+
+                <tr>
+                    <td>Class 10</td>
+                    <td>CBSE</td>
+                    <td>2024</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- Flexbox -->
+
+        <section class="card" id="things">
+
+            <h2>Things About Me</h2>
+
+            <div class="flex-box">
+
+                <div class="item">
+                    <h3>What I Know</h3>
+                    <p>C Programming</p>
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>Little bit of Python</p>
+                </div>
+
+                <div class="item">
+                    <h3>Free Time</h3>
+                    <p>🏸 Badminton</p>
+                    <p>🏏 Cricket</p>
+                    <p>⚽ Football</p>
+                    <p>Watching videos</p>
+                </div>
+
+                <div class="item">
+                    <h3>Currently Learning</h3>
+                    <p>More about C</p>
+                    <p>Web Development</p>
+                    <p>LaTeX</p>
+                    <p>New technology</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Small personal section -->
+
+        <section class="thought" id="goals">
+
+            <h2>What I Want To Do</h2>
+
+            <p>
+                Right now, my main focus is to get better at coding and
+                understand the basics properly. I also want to make some
+                projects instead of only studying theory.
+            </p>
+
+        </section>
+
+
+        <footer>
+
+            <p>Made by Tanmay | 2026</p>
+
+        </footer>
+
+    </div>
+
+</body>
+</html>

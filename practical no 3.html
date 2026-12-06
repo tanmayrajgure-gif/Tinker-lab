@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form>
+
+<fieldset>
+<legend>Personal Details</legend>
+
+<label for="name">Full Name:</label>
+<input type="text" id="name" name="name"
+       placeholder="Enter your full name"
+       required autocomplete="name">
+<br><br>
+
+<label for="password">Password:</label>
+<input type="password" id="password" name="password"
+       placeholder="Enter password" required>
+<br><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email"
+       placeholder="Enter your email"
+       required autocomplete="email">
+<br><br>
+
+<label for="mobile">Mobile Number:</label>
+<input type="tel" id="mobile" name="mobile"
+       placeholder="Enter mobile number"
+       required autocomplete="tel">
+<br><br>
+
+<label for="dob">Date of Birth:</label>
+<input type="date" id="dob" name="dob">
+<br><br>
+
+</fieldset>
+
+<fieldset>
+<legend>Gender</legend>
+
+<input type="radio" id="male" name="gender" value="male">
+<label for="male">Male</label>
+
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+
+<input type="radio" id="other" name="gender" value="other">
+<label for="other">Other</label>
+
+</fieldset>
+
+<fieldset>
+<legend>Address Details</legend>
+
+<label for="address">Full Address:</label>
+<textarea id="address" name="address"
+          placeholder="Enter your complete address"></textarea>
+<br><br>
+
+<label for="city">City:</label>
+<input type="text" id="city" name="city"
+       placeholder="Enter city">
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
